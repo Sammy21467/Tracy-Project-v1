@@ -1,7 +1,7 @@
 from turtle import *
 
 # colors and extras
-bgcolor("beige")
+bgcolor("grey")
 
 # Write "Sam's movies" at the top
 color("dark red")
@@ -65,3 +65,4 @@ for movie, director in myMovies.items():
     pendown()
     
 done()
+ 
